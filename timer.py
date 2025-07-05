@@ -6,3 +6,7 @@ def start_timer(seconds):
     print("Time is up!")
 
 start_timer(5)
+
+
+def reset_timer():
+    print("Timer reset!")
