@@ -10,3 +10,6 @@ start_timer(5)
 
 def reset_timer():
     print("Timer reset!")
+
+
+print("Mini Timer CLI ready")
